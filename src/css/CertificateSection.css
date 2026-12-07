@@ -68,6 +68,16 @@
   animation: slideDown 0.8s ease-out;
 }
 
+.certificate-section .secret-title-btn {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: default;
+}
+
 .certificate-section .section-title::after {
   content: '';
   position: absolute;

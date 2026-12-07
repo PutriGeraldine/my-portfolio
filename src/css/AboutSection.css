@@ -111,21 +111,133 @@
 }
 
 /* ================= PROFILE CARD ================= */
+.profile-card {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
 .profile-name {
   font-size: 1.25rem;
   font-weight: 700;
-  margin-bottom: 3px;
+  margin-bottom: 0;
+}
+
+.profile-name-btn {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: default;
+  text-align: inherit;
 }
 
 .profile-role {
-  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.86rem;
+  line-height: 1.45;
   opacity: 0.85;
 }
 
 .profile-note {
   font-size: 0.82rem;
-  margin-top: 5px;
+  margin-top: 2px;
   opacity: 0.7;
+}
+
+.cv-upload-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(8, 6, 20, 0.72);
+}
+
+.cv-upload-panel {
+  width: min(420px, 100%);
+  padding: 1.25rem;
+  border-radius: 16px;
+  background: #24183f;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  text-align: left;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cv-upload-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+
+.cv-upload-head h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.cv-upload-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cv-upload-panel p {
+  margin: 0.75rem 0 1rem;
+  color: #d4d4d8;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.cv-upload-file {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #8b5cf6, #a855f7, #ec4899);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cv-upload-file input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.cv-upload-status {
+  margin-top: 0.9rem !important;
+}
+
+.cv-upload-reset {
+  display: block;
+  margin-top: 0.9rem;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #c4b5fd;
+  font-size: 0.88rem;
+  cursor: pointer;
 }
 
 /* ================= Animation ================= */
@@ -169,6 +281,11 @@
     width: 100%;
     max-width: 500px;
     align-items: center;
+  }
+
+  .profile-card {
+    align-items: center;
+    text-align: center;
   }
 }
 

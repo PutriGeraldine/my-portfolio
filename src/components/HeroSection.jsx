@@ -54,7 +54,11 @@ const HeroSection = ({ scrollToSection }) => {
               <span className="highlight">Putri Geraldine Alexsandra Sihombing</span>
             </h1>
             <p className="hero-subtitle">
-              <span className="subtitle-text">Creative Designer & Quality Assurance</span>
+              <span className="subtitle-text">
+                <span className="subtitle-line">Web Developer & Quality Assurance</span>
+                <span className="subtitle-sep"> | </span>
+                <span className="subtitle-line">Web Development, Software Testing & Quality Assurance</span>
+              </span>
             </p>
             <div className="hero-buttons">
               <button
